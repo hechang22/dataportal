@@ -5,7 +5,6 @@ export const CELL_TYPES = [
     { value: 'Unswitched memory B cell', label: 'Unswitched memory B cell' },
     { value: 'Double negative B cell', label: 'Double negative B cell' },
     { value: 'Plasmablasts', label: 'Plasmablasts' },
-    { value: 'Plasma', label: 'Plasma' },
   
     // --- CD4+ T Cells ---
     { value: 'Naive CD4 cell', label: 'Naive CD4+ T cell' },
@@ -37,5 +36,4 @@ export const CELL_TYPES = [
     // --- Others ---
     { value: 'NK cell', label: 'NK cell' },
     { value: 'Platelet', label: 'Platelet' },
-    { value: 'EV', label: 'EV (Extracellular Vesicles)' },
   ];
